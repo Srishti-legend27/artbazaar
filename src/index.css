@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: smooth fonts and layout reset */
+html, body, #root {
+  height: 100%;
+  font-family: system-ui, sans-serif;
+}

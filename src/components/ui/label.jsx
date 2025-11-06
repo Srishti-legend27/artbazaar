@@ -1,0 +1,11 @@
+import React from "react";
+import { cn } from "./utils";
+
+export function Label({ className, ...props }) {
+  return (
+    <label
+      className={cn("text-sm font-medium text-slate-700", className)}
+      {...props}
+    />
+  );
+}
